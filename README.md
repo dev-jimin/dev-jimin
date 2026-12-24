@@ -1,4 +1,3 @@
-<p align="center"><img src="https://github.com/user-attachments/assets/85900593-92cd-45d4-af12-b10e2bbea336" width="180" alt="안경을 쓴 개발자 캐릭터"></p>
 
 <h1 align="center">안녕하세요, 김지민입니다.</h1>
 <p align="center"><strong>iOS 개발자 · 모바일 아키텍처 · 프로덕트 개발</strong></p>
