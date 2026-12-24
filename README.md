@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="./ai-developer.gif" alt="AI와 함께 코딩하는 개발자 캐릭터" width="320">
+</p>
 
 <h1 align="center">안녕하세요, 김지민입니다.</h1>
 <p align="center"><strong>iOS 개발자 · 모바일 아키텍처 · 프로덕트 개발</strong></p>
