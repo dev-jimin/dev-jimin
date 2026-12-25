@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./ai-team-studio-wide.gif" alt="여섯 AI와 함께 개발하는 김지민의 작업실" width="900">
+  <img src="./ai-team-studio-hd.gif" alt="여섯 AI와 함께 개발하는 김지민의 작업실" width="900">
 </p>
 
 <h1 align="center">안녕하세요, 김지민입니다.</h1>
